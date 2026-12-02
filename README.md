@@ -123,8 +123,3 @@ I'm always interested in connecting with engineers, exchanging ideas and collabo
 <p align="center">
   <i>Building better software, one iteration at a time. 🚀</i>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daniseguraf&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniseguraf&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
